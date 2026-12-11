@@ -1,0 +1,2 @@
+# Ignore git-ignore-files directories and their contents at any repository depth
+git-ignore-files/
