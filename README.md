@@ -85,10 +85,10 @@ This repository uses two licenses, CC BY-NC-ND 4.0 and the MIT License, dependin
 
 | Material | License | Remarks |
 |:---|:---|:---|
-| **Power BI report** (`.pbix` file, including its data model, Power Query steps, and DAX measures), **documentation, and visual assets** (this README, code shown in it, diagrams, and screenshots) | **CC BY-NC-ND 4.0** (LICENSE) | You may download, clone, and modify the report for your own non-commercial use (for example, by connecting it to your own SQL Server), and share it unmodified for non-commercial purposes with attribution to Czarina Besares ([`czarks-dataworks`](https://github.com/czarks-dataworks)). You may not share modified versions or use the materials commercially. |
-| **Sample data** embedded in the `.pbix` file and shown in screenshots | **MIT License** (LICENSE-DATA.md) | The notice carries the copyright of both Data With Baraa (the original dataset) and myself (my transformations in the [SQL Data Warehouse Project](https://github.com/czarks-dataworks/sql-data-warehouse-project)). |
+| **Power BI report** (`.pbix` file, including its data model, Power Query steps, and DAX measures), **documentation, and visual assets** (this README, code shown in it, diagrams, and screenshots) | **CC BY-NC-ND 4.0** (LICENSE.md) | You may download, clone, and modify the report for your own non-commercial use (for example, by connecting it to your own SQL Server), and share it unmodified for non-commercial purposes with attribution to Czarina Besares ([`czarks-dataworks`](https://github.com/czarks-dataworks)). You may not share modified versions or use the materials commercially. |
+| **Sample data** embedded in the `.pbix` file and shown in screenshots | **MIT License** (LICENSE-DATA) | The notice carries the copyright of both Data With Baraa (the original dataset) and myself (my transformations in the [SQL Data Warehouse Project](https://github.com/czarks-dataworks/sql-data-warehouse-project)). |
 
-See [LICENSE](LICENSE) and [LICENSE-DATA.md](LICENSE-DATA.md) for the full terms.
+See [LICENSE.md](LICENSE.md) and [LICENSE-DATA](LICENSE-DATA) for the full terms.
 
 <a id="about-me"></a>
 ## 👩🏻‍💻 About Me
