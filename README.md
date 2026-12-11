@@ -19,8 +19,8 @@
 &emsp; 🛡️ [Data Quality & Validation](#️-data-quality--validation) \
 &emsp; ⚙️ [Repository & Setup Guide](#️-repository--setup-guide) \
 &emsp; ✨ [Credits & Enhancements](#-credits--enhancements) \
-&emsp; 📜 [Licenses](#-licenses) \
 -->
+&emsp; 📜 [Licenses](#-licenses) \
 &emsp; 👩🏻‍💻 [About Me](#about-me)
 
 💡 **Tip:** On the GitHub repository page, you can use the **Outline** button (☰) at the top right of this README to jump to any section.
@@ -79,9 +79,16 @@ This is an independent project that builds on the guided [SQL Data Warehouse](ht
 
 Unless otherwise stated, all images are my own. This README is also written in my own words, especially catering to non-technical readers.
 
-## 📜 License
+## 📜 Licenses
 
-This project is licensed under the [MIT License](LICENSE). The original copyright notice from the source project is retained alongside mine.
+This repository uses two licenses, CC BY-NC-ND 4.0 and the MIT License, depending on the type of material:
+
+| Material | License | Remarks |
+|:---|:---|:---|
+| **Power BI report** (`.pbix` file, including its data model, Power Query steps, and DAX measures), **documentation, and visual assets** (this README, code shown in it, diagrams, and screenshots) | **CC BY-NC-ND 4.0** (LICENSE) | You may download, clone, and modify the report for your own non-commercial use (for example, by connecting it to your own SQL Server), and share it unmodified for non-commercial purposes with attribution to Czarina Besares ([`czarks-dataworks`](https://github.com/czarks-dataworks)). You may not share modified versions or use the materials commercially. |
+| **Sample data** embedded in the `.pbix` file and shown in screenshots | **MIT License** (LICENSE-DATA.md) | The notice carries the copyright of both Data With Baraa (the original dataset) and myself (my transformations in the [SQL Data Warehouse Project](https://github.com/czarks-dataworks/sql-data-warehouse-project)). |
+
+See [LICENSE](LICENSE) and [LICENSE-DATA.md](LICENSE-DATA.md) for the full terms.
 
 <a id="about-me"></a>
 ## 👩🏻‍💻 About Me
